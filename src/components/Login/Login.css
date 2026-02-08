@@ -1,0 +1,9 @@
+.login-container {
+    background-image: url("../../assets/bg-image.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+}

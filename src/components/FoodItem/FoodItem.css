@@ -1,0 +1,7 @@
+.card-img-top {
+  width: 100%;
+  height: 250px;        /* మీరు కోరుకున్న ఫిక్స్ హైట్ */
+  object-fit: cover;    /* ఇమేజ్‌ను బాక్స్‌లో పర్ఫెక్ట్‌గా కట్ చేసి ఫిట్ చేస్తుంది */
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}

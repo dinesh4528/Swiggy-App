@@ -1,0 +1,18 @@
+.logo {
+    margin-right: 25px;
+
+}
+.active{
+    color: #ff5722 ! important;
+    
+}
+
+.menubar-right{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    
+}
+.dropdown-menu{
+   cursor: pointer  ; 
+}
